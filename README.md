@@ -2,6 +2,7 @@
 - 👀 I’m interested in Creating UI and Development with Security practices
 - 🌱 I’m a consultant, Sr. Software Engineer ....  List goes on
 - 📫 How to reach me: Mail me on manikanthapanigrahi@gmail.com
+- 💻 Know more about me on manii.devevelopers.com
 
 <!---
 Manikanth1801/Manikanth1801 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
