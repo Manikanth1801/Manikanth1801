@@ -1,5 +1,5 @@
-- 👋 Hi, I’m Manikantha You can call me Mani
-- 👀 I’m interested in Creating UI and Development with Security practices
+- 👋 Hi, I’m Manikantha You can call me Manii
+- 👀 I’m interested in solving problems developing apps and business with best Security practices
 - 🌱 I’m a consultant, Sr. Software Engineer ....  List goes on
 - 📫 How to reach me: Mail me on manikanthapanigrahi@gmail.com
 - 💻 Know more about me on [manii.devevelopers.com](https://manii.devevelopers.com/)
